@@ -1,0 +1,12 @@
+/* Life Line Hospitals: responsive overrides */
+@media(min-width:1440px){.wrap,.chakra-inner{width:min(1280px,92%)}}
+@media(max-width:1180px){#menu{gap:1rem;font-size:.92rem}.btn.dk{padding:.7rem 1rem}}
+@media(max-width:1024px){.g4{grid-template-columns:repeat(2,1fr)}.fg{grid-template-columns:1fr 1fr}}
+@media(max-width:960px){#burger{display:block}.btn.dk{display:none}.btn.mob{display:inline-flex;margin-top:.8rem}
+#menu{position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;margin:0;background:#fff;padding:0 4%;max-height:0;overflow:hidden;opacity:0;transition:max-height .4s,opacity .3s,padding .3s;box-shadow:var(--sh)}
+#menu.open{max-height:560px;opacity:1;padding:1rem 4% 1.4rem}#menu>a:not(.btn){padding:.75rem 0;border-bottom:1px solid #eef2f8}
+#burger.x span:nth-child(1){transform:translateY(7px) rotate(45deg)}#burger.x span:nth-child(2){opacity:0}#burger.x span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.chakra-inner,.two{grid-template-columns:1fr}.chakra-image{order:2;max-width:480px;margin:0 auto;width:100%}.chakra-hero{padding-top:1.5rem}.g3,.gal{grid-template-columns:repeat(2,1fr)}.tb>span:not(.tph){display:none}}
+@media(max-width:767px){.tb{justify-content:center;font-size:.8rem}.tb>a{display:none}.tph{justify-content:center}.chakra-badge{left:2%;font-size:.85rem;padding:.55rem .8rem}h1{font-size:clamp(1.8rem,8vw,2.3rem)}.sec{padding:3rem 0}}
+@media(max-width:600px){.g4,.g3,.gal,.fg{grid-template-columns:1fr}.btns .btn,.eg .btn{width:100%}.form{padding:1.3rem}.lb img{max-width:92vw}#lbP{left:.3rem}#lbN{right:.3rem}.chakra-prev,.chakra-next{width:40px;height:40px}.abimg{padding:0 0 1rem 1rem}}
+@media(max-width:360px){.logo{font-size:1.15rem}.tph{gap:.6rem}}
